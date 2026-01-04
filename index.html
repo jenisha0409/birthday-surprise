@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Megh 💙</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /*
+        ==========================================
+        MASCULINE COLOR PALETTE
+        ==========================================
+        Primary: Deep Navy (#1a2332, #0f1620)
+        Secondary: Midnight Blue (#2c3e50, #34495e)
+        Accents: Teal (#1abc9c, #16a085), Electric Blue (#3498db)
+        Neutrals: Steel Gray (#95a5a6), Charcoal (#2c3e50)
+        Highlights: Muted Gold (#d4af37, #b8964f)
+        ==========================================
+        */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            /* Masculine gradient: Deep navy to charcoal */
+            background: linear-gradient(135deg, #1a2332 0%, #2c3e50 50%, #34495e 100%);
+            color: #ecf0f1;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Password Screen - Sleek Dark Theme */
+        .password-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(135deg, #0f1620 0%, #1a2332 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .password-box {
+            background: rgba(44, 62, 80, 0.95);
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            border: 1px solid rgba(26, 188, 156, 0.3);
+        }
+
+        .password-box h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2em;
+            color: #1abc9c;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .password-box input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #34495e;
+            border-radius: 10px;
+            font-size: 1.1em;
+            text-align: center;
+            font-family: 'Quicksand', sans-serif;
+            margin: 20px 0;
+            outline: none;
+            transition: all 0.3s;
+            background: rgba(52, 73, 94, 0.5);
+            color: #ecf0f1;
+        }
+
+        .password-box input:focus {
+            border-color: #1abc9c;
+            box-shadow: 0 0 20px rgba(26, 188, 156, 0.4);
+            background: rgba(52, 73, 94, 0.8);
+        }
+
+        .unlock-btn {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-family: 'Quicksand', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(26, 188, 156, 0.4);
+            font-weight: 500;
+        }
+
+        .unlock-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(26, 188, 156, 0.5);
+        }
+
+        .error-msg {
+            color: #e74c3c;
+            margin-top: 15px;
+            font-size: 1em;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        /* Subtle Sparkle Effects - Minimal */
+        .sparkle {
+            position: fixed;
+            width: 3px;
+            height: 3px;
+            background: #3498db;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: sparkleFloat 3s infinite;
+            box-shadow: 0 0 8px rgba(52, 152, 219, 0.6);
+        }
+
+        @keyframes sparkleFloat {
+            0%, 100% { transform: translateY(0) scale(1); opacity: 0; }
+            50% { transform: translateY(-100px) scale(1.2); opacity: 0.7; }
+        }
+
+        .main-content {
+            display: none;
+        }
+
+        /* Hero Section - Cinematic & Confident */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(15, 22, 32, 0.8) 0%, rgba(26, 35, 50, 0.6) 100%);
+        }
+
+        .hero h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em;
+            color: #1abc9c;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-shadow: 0 5px 20px rgba(26, 188, 156, 0.5);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            color: #95a5a6;
+            letter-spacing: 3px;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8em;
+            color: #1abc9c;
+            text-align: center;
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+        }
+
+        /* Countdown Timer - Modern Card Style */
+        .countdown {
+            background: rgba(44, 62, 80, 0.8);
+            padding: 50px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(52, 73, 94, 0.5);
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .time-unit {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            padding: 25px;
+            border-radius: 15px;
+            min-width: 100px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(26, 188, 156, 0.2);
+        }
+
+        .time-value {
+            font-size: 3em;
+            font-weight: 600;
+            color: #1abc9c;
+            text-shadow: 0 0 20px rgba(26, 188, 156, 0.5);
+            animation: subtlePulse 2s infinite;
+        }
+
+        @keyframes subtlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+
+        .time-label {
+            font-size: 0.9em;
+            color: #95a5a6;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .countdown-text {
+            margin-top: 30px;
+            font-size: 1.2em;
+            color: #7f8c8d;
+        }
+
+        /* Memory Timeline - Sleek Design */
+        .moments {
+            background: rgba(44, 62, 80, 0.6);
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            position: relative;
+            border: 1px solid rgba(52, 73, 94, 0.5);
+        }
+
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #1abc9c 0%, #16a085 100%);
+            transform: translateX(-50%);
+        }
+
+        .memory-item {
+            position: relative;
+            margin: 40px 0;
+            opacity: 0;
+            animation: fadeInMemory 0.8s ease-out forwards;
+        }
+
+        .memory-item:nth-child(1) { animation-delay: 0.2s; }
+        .memory-item:nth-child(2) { animation-delay: 0.5s; }
+        .memory-item:nth-child(3) { animation-delay: 0.8s; }
+        .memory-item:nth-child(4) { animation-delay: 1.1s; }
+
+        @keyframes fadeInMemory {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .memory-content {
+            background: rgba(52, 73, 94, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            width: 45%;
+            transition: all 0.3s;
+            border: 1px solid rgba(26, 188, 156, 0.2);
+        }
+
+        .memory-content:hover {
+            transform: translateX(10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            border-color: rgba(26, 188, 156, 0.4);
+        }
+
+        .memory-item:nth-child(odd) .memory-content {
+            margin-left: 0;
+            margin-right: auto;
+        }
+
+        .memory-item:nth-child(even) .memory-content {
+            margin-left: auto;
+            margin-right: 0;
+        }
+
+        .memory-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 18px;
+            height: 18px;
+            background: #1abc9c;
+            border-radius: 50%;
+            border: 3px solid #2c3e50;
+            box-shadow: 0 0 20px rgba(26, 188, 156, 0.6);
+            z-index: 1;
+        }
+
+        .memory-content p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #ecf0f1;
+            margin: 0;
+        }
+
+        .memory-icon {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        /* PREMIUM AUDIO PLAYER - Dark Music Player Aesthetic */
+        .song-section {
+            background: rgba(44, 62, 80, 0.7);
+            padding: 60px 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(52, 73, 94, 0.5);
+        }
+
+        /* Subtle ambient glow effects */
+        .song-section::before,
+        .song-section::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.05;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .song-section::before {
+            width: 200px;
+            height: 200px;
+            background: #3498db;
+            top: -50px;
+            right: -50px;
+        }
+
+        .song-section::after {
+            width: 150px;
+            height: 150px;
+            background: #1abc9c;
+            bottom: -30px;
+            left: -30px;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+        }
+
+        /* Dark premium audio player with neon glow */
+        .audio-player {
+            background: linear-gradient(135deg, #1a2332 0%, #2c3e50 100%);
+            padding: 45px 40px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 20px 0;
+            max-width: 550px;
+            width: 90%;
+            position: relative;
+            z-index: 1;
+            box-shadow: 
+                0 15px 50px rgba(0, 0, 0, 0.5),
+                0 0 80px rgba(26, 188, 156, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(26, 188, 156, 0.3);
+            animation: audioGlow 4s ease-in-out infinite;
+        }
+
+        @keyframes audioGlow {
+            0%, 100% {
+                box-shadow: 
+                    0 15px 50px rgba(0, 0, 0, 0.5),
+                    0 0 80px rgba(26, 188, 156, 0.15),
+                    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            }
+            50% {
+                box-shadow: 
+                    0 15px 60px rgba(0, 0, 0, 0.6),
+                    0 0 100px rgba(26, 188, 156, 0.25),
+                    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            }
+        }
+
+        .music-note-icon {
+            font-size: 2.5em;
+            color: #1abc9c;
+            margin-bottom: 15px;
+            opacity: 0.8;
+            animation: noteFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes noteFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .song-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.3em;
+            color: #238c87;
+            margin-bottom: 10px;
+            text-shadow: 0 3px 15px rgba(26, 188, 156, 0.4);
+        }
+
+        .artist-name {
+            color: #95a5a6;
+            margin-bottom: 30px;
+            font-size: 1.15em;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        /* Sleek modern audio controls */
+        .audio-controls {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 25px;
+            padding: 25px;
+            background: rgba(52, 73, 94, 0.5);
+            border-radius: 15px;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .play-pause-btn {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            border: none;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.9em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(26, 188, 156, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .play-pause-btn:hover {
+            transform: scale(1.12);
+            box-shadow: 0 15px 40px rgba(26, 188, 156, 0.6);
+        }
+
+        .play-pause-btn:active {
+            transform: scale(1.05);
+        }
+
+        .volume-control {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+            max-width: 220px;
+        }
+
+        .volume-icon {
+            font-size: 1.5em;
+            color: #1abc9c;
+        }
+
+        .volume-slider {
+            flex: 1;
+            height: 6px;
+            border-radius: 10px;
+            background: #34495e;
+            outline: none;
+            -webkit-appearance: none;
+            cursor: pointer;
+        }
+
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            cursor: pointer;
+            box-shadow: 0 3px 12px rgba(26, 188, 156, 0.6);
+            transition: all 0.2s;
+            border: 2px solid white;
+        }
+
+        .volume-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+        }
+
+        .volume-slider::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            cursor: pointer;
+            box-shadow: 0 3px 12px rgba(26, 188, 156, 0.6);
+            border: 2px solid white;
+        }
+
+        audio {
+            display: none;
+        }
+
+        .song-info {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.6em;
+            color: #95a5a6;
+            margin-top: 35px;
+            opacity: 0.95;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ELEGANT SURPRISE SECTION */
+        .surprise-section {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .surprise-btn {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            color: white;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.4em;
+            font-family: 'Quicksand', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 15px 40px rgba(26, 188, 156, 0.4);
+            font-weight: 500;
+        }
+
+        .surprise-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 50px rgba(26, 188, 156, 0.5);
+        }
+
+        .surprise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 22, 32, 0.96);
+            z-index: 1000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            backdrop-filter: blur(5px);
+        }
+
+        .surprise-overlay.show {
+            display: flex;
+            opacity: 1;
+        }
+
+        .surprise-content {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.6);
+            max-width: 750px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            text-align: center;
+            transform: scale(0.85);
+            opacity: 0;
+            transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border: 1px solid rgba(26, 188, 156, 0.3);
+        }
+
+        .surprise-overlay.show .surprise-content {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .surprise-caption {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2em;
+            color: #1abc9c;
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeInText 0.8s ease-out 0.4s forwards;
+        }
+
+        @keyframes fadeInText {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .surprise-image-container {
+            margin: 25px 0;
+            opacity: 0;
+            transform: scale(0.85);
+            animation: imageEntrance 1s ease-out 0.5s forwards;
+        }
+
+        @keyframes imageEntrance {
+            0% {
+                opacity: 0;
+                transform: scale(0.85);
+                filter: blur(10px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+                filter: blur(0px);
+            }
+        }
+
+        .surprise-image {
+            max-width: 100%;
+            height: auto;
+            max-height: 500px;
+            border-radius: 15px;
+            box-shadow: 
+                0 20px 50px rgba(0, 0, 0, 0.5),
+                0 0 40px rgba(26, 188, 156, 0.2);
+            display: block;
+            margin: 0 auto;
+            object-fit: cover;
+            border: 2px solid rgba(26, 188, 156, 0.3);
+        }
+
+        .close-surprise {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            color: white;
+            padding: 15px 45px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(26, 188, 156, 0.4);
+            font-family: 'Quicksand', sans-serif;
+            margin-top: 30px;
+            font-weight: 500;
+        }
+
+        .close-surprise:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(26, 188, 156, 0.5);
+        }
+
+        /* Hug Section */
+        .hug-section {
+            background: rgba(44, 62, 80, 0.6);
+            padding: 60px 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(52, 73, 94, 0.5);
+        }
+
+        .hug-btn {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.3em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 15px 40px rgba(52, 152, 219, 0.4);
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 500;
+        }
+
+        .hug-btn:hover {
+            transform: scale(1.08);
+        }
+
+        .hug-message {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s;
+            margin-top: 30px;
+        }
+
+        .hug-message.show {
+            max-height: 300px;
+        }
+
+        .hug-message p {
+            font-size: 1.3em;
+            color: #95a5a6;
+            line-height: 1.8;
+        }
+
+        /* Easter Egg */
+        .easter-egg {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            font-size: 2em;
+            cursor: pointer;
+            transition: transform 0.3s;
+            z-index: 100;
+            animation: subtleBounce 2s infinite;
+        }
+
+        @keyframes subtleBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .easter-egg:hover {
+            transform: scale(1.2);
+        }
+
+        .easter-message {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            z-index: 1000;
+            transition: transform 0.3s;
+            max-width: 500px;
+            width: 90%;
+            border: 1px solid rgba(26, 188, 156, 0.3);
+        }
+
+        .easter-message.show {
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .easter-message p {
+            font-size: 1.2em;
+            color: #ecf0f1;
+            line-height: 1.8;
+        }
+
+        /* Final Message */
+        .final-message {
+            background: rgba(44, 62, 80, 0.7);
+            padding: 80px 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(52, 73, 94, 0.5);
+        }
+
+        .final-message p {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            line-height: 1.8;
+            color: #95a5a6;
+            margin-bottom: 40px;
+        }
+
+        .love-btn {
+            background: linear-gradient(135deg, #d4af37 0%, #b8964f 100%);
+            color: white;
+            padding: 20px 60px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.5em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            animation: subtleGlow 2s infinite;
+        }
+
+        @keyframes subtleGlow {
+            0%, 100% { box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4); }
+            50% { box-shadow: 0 15px 50px rgba(212, 175, 55, 0.6); }
+        }
+
+        .love-btn:hover {
+            transform: scale(1.08);
+        }
+
+        /* Minimal Confetti - Teal/Blue theme */
+        .confetti {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: #1abc9c;
+            pointer-events: none;
+            animation: confettiFall 3s linear infinite;
+        }
+
+        @keyframes confettiFall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5em; }
+            .hero p { font-size: 1.2em; }
+            .section-title { font-size: 2em; }
+            .time-unit { min-width: 80px; padding: 20px; }
+            .time-value { font-size: 2em; }
+            section { padding: 50px 15px; }
+            
+            .timeline::before { left: 30px; }
+            
+            .memory-content {
+                width: calc(100% - 80px);
+                margin-left: 60px !important;
+                margin-right: 0 !important;
+            }
+            
+            .memory-dot { left: 30px; }
+            
+            .audio-player {
+                padding: 35px 25px;
+                width: 95%;
+            }
+
+            .play-pause-btn {
+                width: 60px;
+                height: 60px;
+                font-size: 1.6em;
+            }
+
+            .volume-control { max-width: 150px; }
+            .surprise-caption { font-size: 1.7em; }
+            .song-name { font-size: 1.9em; }
+            .surprise-content { padding: 35px 25px; }
+            .surprise-image { max-height: 350px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Password Screen -->
+    <div class="password-screen" id="passwordScreen">
+        <div class="password-box">
+            <h2>This surprise is only for you, Megh ❤️</h2>
+            <input type="password" id="passwordInput" placeholder="Enter password">
+            <button class="unlock-btn" id="unlockBtn">Unlock</button>
+            <p class="error-msg" id="errorMsg">Hmm... try again my love 💕</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Hero Section - Cinematic -->
+        <section class="hero">
+            <h1>Happy Birthday My Love 🎉💙</h1>
+            <p>Today is all about you.</p>
+        </section>
+
+        <!-- Countdown Timer - Modern Card -->
+        <section class="countdown">
+            <h2 class="section-title">Counting Every Moment</h2>
+            <div class="timer">
+                <div class="time-unit">
+                    <div class="time-value" id="days">0</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">0</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">0</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">0</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+            <p class="countdown-text">Counting every second until I celebrate you 💙</p>
+        </section>
+
+        <!-- Memory Timeline - Sleek -->
+        <section class="moments">
+            <h2 class="section-title">Our Beautiful Moments Together</h2>
+            <div class="timeline">
+                <div class="memory-item">
+                    <div class="memory-dot"></div>
+                    <div class="memory-content">
+                        <div class="memory-icon">✨</div>
+                        <p>The way you calm me down without even trying.</p>
+                    </div>
+                </div>
+                <div class="memory-item">
+                    <div class="memory-dot"></div>
+                    <div class="memory-content">
+                        <div class="memory-icon">🌟</div>
+                        <p>How you make ordinary days feel special just by being you.</p>
+                    </div>
+                </div>
+                <div class="memory-item">
+                    <div class="memory-dot"></div>
+                    <div class="memory-content">
+                        <div class="memory-icon">💫</div>
+                        <p>Every time you smile and my heart forgets how to be normal.</p>
+                    </div>
+                </div>
+                <div class="memory-item">
+                    <div class="memory-dot"></div>
+                    <div class="memory-content">
+                        <div class="memory-icon">🌙</div>
+                        <p>The comfort of your presence — my favorite place to be.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Audio Player - Dark Theme -->
+        <section class="song-section">
+            <h2 class="section-title">This Song Feels Like You, Megh 🎶</h2>
+            <div class="audio-player">
+                <div class="music-note-icon">🎵</div>
+                <div class="song-name">Tu Hain Toh</div>
+                <div class="artist-name">by Neeti Mohan</div>
+                <div class="audio-controls">
+                    <button class="play-pause-btn" id="playPauseBtn">▶️</button>
+                    <div class="volume-control">
+                        <span class="volume-icon">🔊</span>
+                        <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="70">
+                    </div>
+                </div>
+                <!-- 
+                ==========================================
+                AUDIO FILE: Add your MP3 file here
+                ==========================================
+                Replace "your-audio-file.mp3" with your actual audio file path
+                Example: <source src="music/tu-hain-toh.mp3" type="audio/mpeg">
+                -->
+                <audio id="bgMusic" loop>
+                    <source src="Tu_Hain_Toh.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+            <p class="song-info">Every time I hear this song, it feels like you — calm, warm, and home.</p>
+        </section>
+
+        <!-- Elegant Surprise Section -->
+        <section class="surprise-section">
+            <h2 class="section-title">I Have Something for You</h2>
+            <button class="surprise-btn" id="surpriseBtn">Click for Your Surprise 🎁</button>
+        </section>
+
+        <!-- Surprise Overlay with Image -->
+        <div class="surprise-overlay" id="surpriseOverlay">
+            <div class="surprise-content">
+                <div class="surprise-caption">I love you 💙</div>
+                <div class="surprise-image-container">
+                    <!-- 
+                    ==========================================
+                    IMPORTANT: REPLACE YOUR IMAGE HERE
+                    ==========================================
+                    Replace the src below with your own image file path
+                    Examples:
+                    - Local file: src="images/surprise-photo.jpg"
+                    - Online URL: src="https://your-url.com/image.jpg"
+                    
+                    Recommended image size: 600-800px width for best quality
+                    -->
+                    <img src="img.jpeg" 
+                         alt="Surprise for Megh" 
+                         class="surprise-image">
+                </div>
+                <button class="close-surprise" id="closeSurpriseBtn">Close</button>
+            </div>
+        </div>
+
+        <!-- Hug Section -->
+        <section class="hug-section">
+            <h2 class="section-title">A Hug, Just for You 🤗</h2>
+            <button class="hug-btn" id="hugBtn">Tap for a Hug</button>
+            <div class="hug-message" id="hugMessage">
+                <p>Imagine me hugging you really tight right now, Megh. No words. Just love.</p>
+            </div>
+        </section>
+
+        <!-- Final Message -->
+        <section class="final-message">
+            <p>Megh, you are my safe place, my happiness, and my heart. Thank you for being you. Happy Birthday, my love 💙</p>
+            <button class="love-btn" id="loveBtn">I Love You</button>
+        </section>
+    </div>
+
+    <!-- Easter Egg -->
+    <div class="easter-egg" id="easterEgg">💙</div>
+    <div class="easter-message" id="easterMessage">
+        <p>If you found this, it means you notice the little things — and that's one of the reasons I love you, Megh 💙</p>
+    </div>
+
+    <script>
+        // ===========================================
+        // PASSWORD PROTECTION
+        // ===========================================
+        function checkPassword() {
+            var input = document.getElementById('passwordInput');
+            var password = input.value;
+            
+            // Password: "megh" (case insensitive)
+            if (password === 'megh' || password === 'Megh') {
+                document.getElementById('passwordScreen').style.display = 'none';
+                document.getElementById('mainContent').style.display = 'block';
+                createConfetti();
+            } else {
+                var errorMsg = document.getElementById('errorMsg');
+                errorMsg.style.opacity = '1';
+                input.value = '';
+                setTimeout(function() {
+                    errorMsg.style.opacity = '0';
+                }, 2000);
+            }
+        }
+
+        document.getElementById('unlockBtn').addEventListener('click', checkPassword);
+        document.getElementById('passwordInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') checkPassword();
+        });
+
+        // ===========================================
+        // COUNTDOWN TIMER - SET TO FEBRUARY 25TH
+        // ===========================================
+        function updateCountdown() {
+            // Birthday set to February 25th, 2026
+            // Update the year if needed (e.g., 2027 for next year)
+            var birthday = new Date('2026-02-25T00:00:00');
+            var now = new Date();
+            var diff = birthday - now;
+
+            if (diff > 0) {
+                var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                var minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                var seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = days;
+                document.getElementById('hours').textContent = hours;
+                document.getElementById('minutes').textContent = minutes;
+                document.getElementById('seconds').textContent = seconds;
+            } else {
+                // Birthday has passed - show zeros
+                document.getElementById('days').textContent = '0';
+                document.getElementById('hours').textContent = '0';
+                document.getElementById('minutes').textContent = '0';
+                document.getElementById('seconds').textContent = '0';
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // ===========================================
+        // PREMIUM AUDIO PLAYER
+        // ===========================================
+        var isPlaying = false;
+        var music = document.getElementById('bgMusic');
+        var playPauseBtn = document.getElementById('playPauseBtn');
+        var volumeSlider = document.getElementById('volumeSlider');
+
+        // Play/Pause functionality - Audio will not restart unnecessarily
+        playPauseBtn.addEventListener('click', function() {
+    if (isPlaying) {
+        music.pause();
+        playPauseBtn.textContent = '▶️';
+        isPlaying = false;
+    } else {
+        music.play().then(() => {
+            playPauseBtn.textContent = '⏸️';
+            isPlaying = true;
+        }).catch(err => {
+            console.log('Audio play error:', err);
+            alert('Tap again to play the song 🎶');
+        });
+    }
+});
+
+
+        // Volume control
+        volumeSlider.addEventListener('input', function() {
+            music.volume = this.value / 100;
+        });
+
+        // Set initial volume to 70%
+        music.volume = 0.7;
+
+        // ===========================================
+        // ELEGANT SURPRISE SECTION
+        // ===========================================
+        document.getElementById('surpriseBtn').addEventListener('click', function() {
+            document.getElementById('surpriseOverlay').classList.add('show');
+            createConfetti();
+        });
+
+        // Close surprise button
+        document.getElementById('closeSurpriseBtn').addEventListener('click', function() {
+            document.getElementById('surpriseOverlay').classList.remove('show');
+        });
+
+        // Close when clicking outside the surprise content
+        document.getElementById('surpriseOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                this.classList.remove('show');
+            }
+        });
+
+        // Prevent closing when clicking inside the surprise content
+        document.querySelector('.surprise-content').addEventListener('click', function(e) {
+            e.stopPropagation();
+        });
+
+        // ===========================================
+        // HUG SECTION
+        // ===========================================
+        document.getElementById('hugBtn').addEventListener('click', function() {
+            document.getElementById('hugMessage').classList.add('show');
+        });
+
+        // ===========================================
+        // EASTER EGG
+        // ===========================================
+        document.getElementById('easterEgg').addEventListener('click', function() {
+            var easterMsg = document.getElementById('easterMessage');
+            easterMsg.classList.add('show');
+            setTimeout(function() {
+                easterMsg.classList.remove('show');
+            }, 4000);
+        });
+
+        // ===========================================
+        // FINAL LOVE BUTTON
+        // ===========================================
+        document.getElementById('loveBtn').addEventListener('click', function() {
+            createConfetti();
+            alert('I love you too, forever and always 💙');
+        });
+
+        // ===========================================
+        // MINIMAL SPARKLE EFFECTS
+        // ===========================================
+        function createSparkles() {
+            for (var i = 0; i < 20; i++) {
+                setTimeout(function() {
+                    var sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.top = Math.random() * 100 + '%';
+                    sparkle.style.animationDelay = Math.random() * 3 + 's';
+                    document.body.appendChild(sparkle);
+                }, i * 100);
+            }
+        }
+
+        createSparkles();
+
+        // ===========================================
+        // CONFETTI ANIMATION - Teal/Blue theme
+        // ===========================================
+        function createConfetti() {
+            var colors = ['#1abc9c', '#3498db', '#16a085', '#2980b9'];
+            for (var i = 0; i < 40; i++) {
+                setTimeout(function() {
+                    var confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDelay = Math.random() * 3 + 's';
+                    confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    document.body.appendChild(confetti);
+                    setTimeout(function() {
+                        confetti.remove();
+                    }, 5000);
+                }, i * 50);
+            }
+        }
+    </script>
+</body>
+</html>
